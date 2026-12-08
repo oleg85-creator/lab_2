@@ -21,6 +21,7 @@
 </head>
 <body>
   <header id="site-header">
+    <button id="theme-toggle" type="button">Змінити тему</button>
     <h1>Паук Олег</h1>
     <!-- 3. ВБУДОВАНИЙ (inline) спосіб: стиль в атрибуті style -->
     <p style="font-size: 1.25rem; letter-spacing: 0.05em;">Веброзробник та розробник Telegram-ботів</p>
@@ -69,6 +70,10 @@
         <li>Розробка Telegram-ботів</li>
       </ol>
     </section>
+    <section id="reviews" class="card wide">
+      <h2>Відгуки роботодавців</h2>
+      <div id="reviews-list">Завантаження…</div>
+    </section>
   </main>
 
   <footer>
@@ -78,6 +83,21 @@
       <li>GitHub: <a href="https://github.com/oleg85-creator" target="_blank">github.com/oleg85-creator</a></li>
       <li>Telegram: <a href="https://t.me/a1ezhaa" target="_blank">@a1ezhaa</a></li>
     </ul>
+    <h2>Системна інформація</h2>
+    <ul id="system-info"></ul>
   </footer>
+
+  <dialog id="feedback">
+    <form action="https://formspree.io/f/xeakowzq" method="POST">
+      <h2>Зворотний зв'язок</h2>
+      <input name="name" placeholder="Ім'я" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="phone" placeholder="Номер телефону" required>
+      <textarea name="message" rows="4" placeholder="Повідомлення" required></textarea>
+      <button type="submit">Надіслати</button>
+      <button type="button" id="close-feedback">Закрити</button>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -162,3 +162,15 @@ footer a {
     padding: 16px;
   }
 }
+
+/* ---------- Нічна тема ---------- */
+body.dark, .dark main { color: #e2e8f0; }
+body.dark { background-color: #0f172a; }
+.dark main section { background-color: #1e293b; border-color: #334155; }
+.dark main h2, .dark main h3 { color: #93c5fd; }
+.dark main p { color: #e2e8f0; }
+dialog { margin: auto; padding: 24px; border: 0; border-radius: 12px; width: min(90vw, 400px); background: #fff; color: #1e293b; }
+dialog::backdrop { background: rgb(0 0 0 / 0.6); }
+dialog input, dialog textarea { display: block; width: 100%; margin-bottom: 8px; padding: 8px; border: 1px solid #94a3b8; border-radius: 6px; }
+dialog button, #theme-toggle { padding: 8px 14px; margin-right: 8px; border: 1px solid #94a3b8; border-radius: 6px; background: #f1f5f9; color: #1e293b; cursor: pointer; }
+footer ul { overflow-wrap: anywhere; }

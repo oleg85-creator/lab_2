@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+/* ---------- Нічна тема ---------- */
+body.dark, .dark main { color: #e2e8f0; }
+body.dark { background-color: #0f172a; }
+.dark main section { background-color: #1e293b; border-color: #334155; }
+.dark main h2, .dark main h3 { color: #93c5fd; }
+.dark main p { color: #e2e8f0; }
+body { background-color: #f1f5f9; color: #1e293b; }
+body.dark { background-color: #0f172a; color: #e2e8f0; }
